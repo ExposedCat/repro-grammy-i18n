@@ -1,0 +1,11 @@
+{
+	"tasks": {
+		"dev": "deno run --watch --env-file=.env -A main.ts",
+		"start": "deno run --env-file=.env -A main.ts"
+	},
+	"imports": {
+		"grammy": "https://deno.land/x/grammy/mod.ts",
+		"grammy_types": "https://deno.land/x/grammy_types/mod.ts",
+		"@grammyjs/i18n": "https://deno.land/x/grammy_i18n/mod.ts"
+	}
+}
